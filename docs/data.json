@@ -2,6 +2,19 @@
   "total_pages": 3813,
   "runs": [
     {
+      "id": 250,
+      "started_at": "2026-12-11T09:05:47.002168+00:00",
+      "finished_at": "2026-12-11T09:13:27.948818+00:00",
+      "discovered": 3815,
+      "successful": 3813,
+      "new_pages": 0,
+      "changed_pages": 0,
+      "removed_pages": 0,
+      "failed_pages": 2,
+      "duration_seconds": 460.950425429,
+      "status": "SUCCESS"
+    },
+    {
       "id": 249,
       "started_at": "2026-12-10T14:06:08.487421+00:00",
       "finished_at": "2026-12-10T14:13:04.572115+00:00",
@@ -246,19 +259,6 @@
       "removed_pages": 2,
       "failed_pages": 2,
       "duration_seconds": 436.56594615,
-      "status": "SUCCESS"
-    },
-    {
-      "id": 230,
-      "started_at": "2026-11-22T06:16:04.851440+00:00",
-      "finished_at": "2026-11-22T06:32:26.825901+00:00",
-      "discovered": 3821,
-      "successful": 3421,
-      "new_pages": 0,
-      "changed_pages": 0,
-      "removed_pages": 0,
-      "failed_pages": 400,
-      "duration_seconds": 981.9893042269999,
       "status": "SUCCESS"
     }
   ],
@@ -4265,6 +4265,26 @@
     }
   ],
   "failures": [
+    {
+      "id": 92905,
+      "run_id": 250,
+      "url": "https://www.excelr.com/mock-interview/data-science-interview-questions/",
+      "status": 404,
+      "error_type": "http_404",
+      "message": "HTTP status 404",
+      "retries": 0,
+      "created_at": "2026-12-11T09:13:22.313194+00:00"
+    },
+    {
+      "id": 92904,
+      "run_id": 250,
+      "url": "https://www.excelr.com/professional-certification-in-big-data-analytics-in-kuala-lumpur-malaysia/",
+      "status": 503,
+      "error_type": "http_503",
+      "message": "HTTP status 503",
+      "retries": 3,
+      "created_at": "2026-12-11T09:12:03.078717+00:00"
+    },
     {
       "id": 92903,
       "run_id": 249,
@@ -9244,26 +9264,6 @@
       "message": "'NoneType' object has no attribute 'get'",
       "retries": 0,
       "created_at": "2026-11-21T19:30:40.232833+00:00"
-    },
-    {
-      "id": 92405,
-      "run_id": 229,
-      "url": "https://www.excelr.com/ruby-cucumber-training/",
-      "status": null,
-      "error_type": "AttributeError",
-      "message": "'NoneType' object has no attribute 'get'",
-      "retries": 0,
-      "created_at": "2026-11-21T19:30:35.029985+00:00"
-    },
-    {
-      "id": 92404,
-      "run_id": 229,
-      "url": "https://www.excelr.com/red-hat-satellite-server-training/",
-      "status": null,
-      "error_type": "AttributeError",
-      "message": "'NoneType' object has no attribute 'get'",
-      "retries": 0,
-      "created_at": "2026-11-21T19:30:34.259732+00:00"
     }
   ]
 }
