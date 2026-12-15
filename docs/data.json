@@ -2,6 +2,19 @@
   "total_pages": 3813,
   "runs": [
     {
+      "id": 255,
+      "started_at": "2026-12-15T09:56:09.481554+00:00",
+      "finished_at": "2026-12-15T10:04:41.050762+00:00",
+      "discovered": 3815,
+      "successful": 3813,
+      "new_pages": 0,
+      "changed_pages": 0,
+      "removed_pages": 0,
+      "failed_pages": 2,
+      "duration_seconds": 511.5735600990001,
+      "status": "SUCCESS"
+    },
+    {
       "id": 254,
       "started_at": "2026-12-14T07:37:54.979796+00:00",
       "finished_at": "2026-12-14T07:43:51.868165+00:00",
@@ -246,19 +259,6 @@
       "removed_pages": 0,
       "failed_pages": 2,
       "duration_seconds": 537.606273853,
-      "status": "SUCCESS"
-    },
-    {
-      "id": 235,
-      "started_at": "2026-12-01T01:41:10.199977+00:00",
-      "finished_at": "2026-12-01T01:47:28.760591+00:00",
-      "discovered": 3815,
-      "successful": 3813,
-      "new_pages": 0,
-      "changed_pages": 0,
-      "removed_pages": 0,
-      "failed_pages": 2,
-      "duration_seconds": 378.56581721099997,
       "status": "SUCCESS"
     }
   ],
@@ -4265,6 +4265,26 @@
     }
   ],
   "failures": [
+    {
+      "id": 92915,
+      "run_id": 255,
+      "url": "https://www.excelr.com/mock-interview/data-science-interview-questions/",
+      "status": 404,
+      "error_type": "http_404",
+      "message": "HTTP status 404",
+      "retries": 0,
+      "created_at": "2026-12-15T10:04:32.517562+00:00"
+    },
+    {
+      "id": 92914,
+      "run_id": 255,
+      "url": "https://www.excelr.com/professional-certification-in-big-data-analytics-in-kuala-lumpur-malaysia/",
+      "status": 503,
+      "error_type": "http_503",
+      "message": "HTTP status 503",
+      "retries": 3,
+      "created_at": "2026-12-15T10:03:06.356841+00:00"
+    },
     {
       "id": 92913,
       "run_id": 254,
@@ -9244,26 +9264,6 @@
       "message": "'NoneType' object has no attribute 'get'",
       "retries": 0,
       "created_at": "2026-11-21T19:31:43.568063+00:00"
-    },
-    {
-      "id": 92415,
-      "run_id": 229,
-      "url": "https://www.excelr.com/service-now/",
-      "status": null,
-      "error_type": "AttributeError",
-      "message": "'NoneType' object has no attribute 'get'",
-      "retries": 0,
-      "created_at": "2026-11-21T19:31:37.847912+00:00"
-    },
-    {
-      "id": 92414,
-      "run_id": 229,
-      "url": "https://www.excelr.com/significance-of-pmp-certification-for-techies/",
-      "status": null,
-      "error_type": "AttributeError",
-      "message": "'NoneType' object has no attribute 'get'",
-      "retries": 0,
-      "created_at": "2026-11-21T19:31:37.627165+00:00"
     }
   ]
 }
