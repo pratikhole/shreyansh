@@ -2,6 +2,19 @@
   "total_pages": 3813,
   "runs": [
     {
+      "id": 271,
+      "started_at": "2026-12-20T17:06:46.676373+00:00",
+      "finished_at": "2026-12-20T17:16:40.033418+00:00",
+      "discovered": 3815,
+      "successful": 3813,
+      "new_pages": 0,
+      "changed_pages": 0,
+      "removed_pages": 0,
+      "failed_pages": 2,
+      "duration_seconds": 593.3648975899999,
+      "status": "SUCCESS"
+    },
+    {
       "id": 270,
       "started_at": "2026-12-20T11:54:33.064887+00:00",
       "finished_at": "2026-12-20T11:58:40.617611+00:00",
@@ -246,19 +259,6 @@
       "removed_pages": 0,
       "failed_pages": 2,
       "duration_seconds": 418.386114488,
-      "status": "SUCCESS"
-    },
-    {
-      "id": 251,
-      "started_at": "2026-12-12T05:40:30.896006+00:00",
-      "finished_at": "2026-12-12T05:47:16.981051+00:00",
-      "discovered": 3815,
-      "successful": 3813,
-      "new_pages": 0,
-      "changed_pages": 0,
-      "removed_pages": 0,
-      "failed_pages": 2,
-      "duration_seconds": 406.089763918,
       "status": "SUCCESS"
     }
   ],
@@ -4265,6 +4265,26 @@
     }
   ],
   "failures": [
+    {
+      "id": 92947,
+      "run_id": 271,
+      "url": "https://www.excelr.com/mock-interview/data-science-interview-questions/",
+      "status": 404,
+      "error_type": "http_404",
+      "message": "HTTP status 404",
+      "retries": 0,
+      "created_at": "2026-12-20T17:16:32.313652+00:00"
+    },
+    {
+      "id": 92946,
+      "run_id": 271,
+      "url": "https://www.excelr.com/professional-certification-in-big-data-analytics-in-kuala-lumpur-malaysia/",
+      "status": 503,
+      "error_type": "http_503",
+      "message": "HTTP status 503",
+      "retries": 3,
+      "created_at": "2026-12-20T17:14:45.033670+00:00"
+    },
     {
       "id": 92945,
       "run_id": 270,
@@ -9244,26 +9264,6 @@
       "message": "'NoneType' object has no attribute 'get'",
       "retries": 0,
       "created_at": "2026-11-21T19:34:06.302060+00:00"
-    },
-    {
-      "id": 92447,
-      "run_id": 229,
-      "url": "https://www.excelr.com/why-to-choose-analytics-as-your-career/",
-      "status": null,
-      "error_type": "AttributeError",
-      "message": "'NoneType' object has no attribute 'get'",
-      "retries": 0,
-      "created_at": "2026-11-21T19:33:59.815670+00:00"
-    },
-    {
-      "id": 92446,
-      "run_id": 229,
-      "url": "https://www.excelr.com/what-is-sitecore-2/",
-      "status": null,
-      "error_type": "AttributeError",
-      "message": "'NoneType' object has no attribute 'get'",
-      "retries": 0,
-      "created_at": "2026-11-21T19:33:59.752608+00:00"
     }
   ]
 }
