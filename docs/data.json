@@ -2,6 +2,19 @@
   "total_pages": 3813,
   "runs": [
     {
+      "id": 282,
+      "started_at": "2026-12-24T13:37:42.682955+00:00",
+      "finished_at": "2026-12-24T13:43:53.511330+00:00",
+      "discovered": 3815,
+      "successful": 3813,
+      "new_pages": 0,
+      "changed_pages": 0,
+      "removed_pages": 0,
+      "failed_pages": 2,
+      "duration_seconds": 370.832957748,
+      "status": "SUCCESS"
+    },
+    {
       "id": 281,
       "started_at": "2026-12-24T05:44:23.268139+00:00",
       "finished_at": "2026-12-24T05:51:54.105025+00:00",
@@ -246,19 +259,6 @@
       "removed_pages": 0,
       "failed_pages": 2,
       "duration_seconds": 258.103961137,
-      "status": "SUCCESS"
-    },
-    {
-      "id": 262,
-      "started_at": "2026-12-18T04:55:10.195315+00:00",
-      "finished_at": "2026-12-18T05:01:12.798166+00:00",
-      "discovered": 3815,
-      "successful": 3813,
-      "new_pages": 0,
-      "changed_pages": 0,
-      "removed_pages": 0,
-      "failed_pages": 2,
-      "duration_seconds": 362.60750320499994,
       "status": "SUCCESS"
     }
   ],
@@ -4265,6 +4265,26 @@
     }
   ],
   "failures": [
+    {
+      "id": 92969,
+      "run_id": 282,
+      "url": "https://www.excelr.com/mock-interview/data-science-interview-questions/",
+      "status": 404,
+      "error_type": "http_404",
+      "message": "HTTP status 404",
+      "retries": 0,
+      "created_at": "2026-12-24T13:43:46.376763+00:00"
+    },
+    {
+      "id": 92968,
+      "run_id": 282,
+      "url": "https://www.excelr.com/professional-certification-in-big-data-analytics-in-kuala-lumpur-malaysia/",
+      "status": 503,
+      "error_type": "http_503",
+      "message": "HTTP status 503",
+      "retries": 3,
+      "created_at": "2026-12-24T13:42:53.980254+00:00"
+    },
     {
       "id": 92967,
       "run_id": 281,
@@ -9244,26 +9264,6 @@
       "message": "'NoneType' object has no attribute 'get'",
       "retries": 0,
       "created_at": "2026-11-22T06:16:10.274970+00:00"
-    },
-    {
-      "id": 92469,
-      "run_id": 230,
-      "url": "https://www.excelr.com/5g-certification-training/",
-      "status": null,
-      "error_type": "AttributeError",
-      "message": "'NoneType' object has no attribute 'get'",
-      "retries": 0,
-      "created_at": "2026-11-22T06:16:10.135480+00:00"
-    },
-    {
-      "id": 92468,
-      "run_id": 230,
-      "url": "https://www.excelr.com/activity/",
-      "status": null,
-      "error_type": "AttributeError",
-      "message": "'NoneType' object has no attribute 'get'",
-      "retries": 0,
-      "created_at": "2026-11-22T06:16:09.986767+00:00"
     }
   ]
 }
